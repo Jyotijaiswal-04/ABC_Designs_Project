@@ -1,0 +1,152 @@
+.main {
+  width: 100%;
+  min-height: 100vh;
+  max-height: 1400px;
+  /* background-color: #1c1c1e; */
+}
+.compare {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 100px;
+}
+.compare p {
+  font-size: 60px;
+  font-weight: bold;
+}
+.cardWrap {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 100px;
+}
+.cardWrap .card p {
+  padding-top: 10px;
+  font-size: 14px;
+  color: #10aca2ff;
+}
+.table {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding-top: 80px;
+  color: white;
+}
+
+/* Row */
+.tableRow {
+  display: flex;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+/* First column (text) */
+.colText {
+  width: 60%;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Tick / lock columns */
+.colIcon {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Price */
+.price {
+  width: 20%;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.price span {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+/* Last row */
+.lastRow {
+  border-bottom: none;
+  padding-top: 24px;
+}
+
+/* media query */
+@media (max-width: 480px) {
+  .compare {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .compare p {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .cardWrap {
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .table {
+    padding-top: 40px;
+  }
+
+  .tableRow {
+    padding: 14px 0;
+  }
+
+  .colText {
+    width: 55%;
+    font-size: 12px;
+  }
+
+  .colIcon {
+    width: 22.5%;
+    font-size: 16px;
+  }
+
+  .price {
+    width: 22.5%;
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .compare {
+    padding: 60px 40px;
+  }
+
+  .compare p {
+    font-size: 42px;
+  }
+
+  .cardWrap {
+    gap: 60px;
+  }
+
+  .table {
+    padding-top: 60px;
+  }
+
+  .colText {
+    width: 58%;
+    font-size: 13px;
+  }
+
+  .colIcon {
+    width: 21%;
+  }
+
+  .price {
+    width: 21%;
+    font-size: 20px;
+  }
+}

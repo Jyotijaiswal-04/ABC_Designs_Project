@@ -1,0 +1,50 @@
+.card {
+  background: #1b1b1b;
+  padding: 40px 32px;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.Test{
+  overflow: hidden;
+}
+
+.quote {
+  color: #2dd4bf;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e5e5e5;
+  margin: 20px 0 30px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  
+  gap: 12px;
+}
+
+.line {
+  width: 30px;
+  height: 2px;
+  background: white;
+}
+
+.author p {
+  font-size: 12px;
+  opacity: 0.9;
+}
+.swiper {
+  width: 100%;
+  height: auto !important;
+  overflow: hidden;
+}
+.swiper-slide {
+  height: auto !important;
+}

@@ -1,0 +1,232 @@
+
+
+
+/* ===== Root Wrapper ===== */
+.main {
+  width: 100%;
+  min-height: 100vh;
+  max-height: 1400px;
+  background-color: #1c1c1e;
+}
+
+/* ===== Header Section ===== */
+.Wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0 40px;
+  text-align: center;
+}
+
+.title {
+  font-size: 10px;
+  color: #10aca2ff;
+  letter-spacing: 1px;
+}
+
+.text1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.text2 {
+  font-size: 20px;
+  color: #d1d1d1;
+  margin-top: -10px;
+}
+
+/* ===== Cards Wrapper ===== */
+.CardWrap {
+  margin-top: 60px;
+  position: relative;
+
+
+}
+
+/* ===== Card Base ===== */
+.card1,
+.card2 {
+  width: 100%;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ===== Card Headings ===== */
+.CardWrap h4 {
+  width: 40%;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ===== Card Text ===== */
+.CardWrap p {
+  width: 40%;
+  font-size: 10px;
+  color: #A0A1A8;
+  margin-top: -12px;
+}
+
+/* ===== Icons ===== */
+.icon {
+  color: #6fdbd4;
+}
+
+/* ===== RTL Card ===== */
+.card2 {
+  direction: rtl;
+  text-align: right;
+}
+
+.img {
+  width: 100%;
+
+  height: auto;
+  position: relative;
+}
+.img img {
+  width: 800px;
+  position: absolute;
+  bottom: -20px;
+  left: 240px;
+}
+.line {
+  margin-top: 50px;
+}
+.textName {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 200px;
+}
+.textName h1 {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.textName .p {
+  font-size: 15px;
+  letter-spacing: 3px;
+}
+
+
+
+
+/* media query */
+
+@media (max-width: 768px) {
+  .main {
+    max-height: none;
+  }
+
+  .Wrapper {
+    padding: 60px 15px 20px;
+  }
+
+  .title {
+    font-size: 9px;
+  }
+
+  .text1,
+  .text2 {
+    font-size: 16px;
+  }
+
+   .CardWrap {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center!important;
+    align-items: center!important;   /* ⭐ main fix */
+    text-align: center!important;
+  }
+
+  .card1,
+  .card2 {
+    padding: 10px;
+    gap: 8px;
+    
+    
+  }
+
+  .CardWrap h4,
+  .CardWrap p {
+    width: 100%;
+    text-align: left;
+  }
+
+  .card2 {
+    direction: ltr;
+    text-align: left;
+  }
+
+  .img {
+    position: static;
+    margin-top: 20px;
+  }
+
+  .img img {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .textName {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    text-align: center;
+    gap: 10px!important;
+  }
+
+  .textName h1 {
+    font-size: 18px;
+  }
+
+  
+
+  .textName .p {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .Wrapper {
+    padding: 80px 20px 30px;
+  }
+
+  .text1,
+  .text2 {
+    font-size: 18px;
+  }
+
+  .CardWrap h4,
+  .CardWrap p {
+    width: 60%;
+  }
+
+  .img img {
+    width: 600px;
+    left: 100px;
+    bottom: -10px;
+  }
+
+  .textName {
+    gap: 100px;
+  }
+
+  .textName h1 {
+    font-size: 36px;
+  }
+
+  .textName span {
+    left: 80px;
+  }
+}

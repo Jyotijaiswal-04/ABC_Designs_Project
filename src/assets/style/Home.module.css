@@ -1,0 +1,98 @@
+.container{
+    width: 100%;
+     max-width: 800px;
+     height: 700px; 
+     max-height: 100vh;
+    
+    background-image: url("../images/home-bg.png");
+background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+    
+
+  
+}
+.Wrapper{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.Wrapper p{
+    width: 52%;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 1px;
+    text-align: center;
+    /* margin-left: 50px; */
+    
+}
+.Wrapper p span{
+    font-weight: bold;
+}
+.Wrapper .homeBtn{
+    width: 15%;
+    padding: 15px;
+    background-color: #6FDBD4;
+    border-radius: 50px;
+    color: black;
+    
+}
+.text{
+    display: flex;
+    
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    bottom: 10px;
+    left: -230px;
+    
+    
+}
+.text p{
+    width: 60%;
+    font-size: 5px;
+    /* text-align: center; */
+}
+.txt {
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .Wrapper p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .Wrapper .homeBtn {
+    width: 80%;
+    font-size: 13px;
+  }
+  .text {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;              /* center karne ke liye */
+    transform: translateX(-50%);
+    width: 90%;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .text p {
+    width: 60%;
+    font-size: 5px;
+    
+  }
+}
+
